@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Circle — conciergerie événementielle</title>
+<meta name="claude:search" content="Site vitrine d'une conciergerie événementielle qui trouve des places de concerts, de sport et d'évènements très demandés. On y voit les disponibilités du moment par évènement, les deux offres (précommande et chasse de place), une offre entreprises, les avis clients et un contact par message Instagram. Fond noir, titres condensés et accents lavande, façon billet de concert.">
+<meta name="description" content="The Circle, conciergerie événementielle : précommande et chasse de place pour les concerts, le sport et les évènements les plus demandés, partout en France.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0E0E0E;--bg2:#161616;--ink:#F4F1EA;--mute:#B5B1A8;--line:#2E2E2E;--acc:#D2C7EE;--vio:#6B52B1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:.01em}
+h2{font-size:clamp(36px,6vw,64px);text-transform:uppercase}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:88px 0;border-top:2px dashed var(--line)}
+.lead{color:var(--mute);font-size:17px;max-width:60ch;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--acc);color:#0E0E0E;font-weight:800;text-decoration:none;letter-spacing:.02em;border:2px solid var(--acc);cursor:pointer;font-size:15px}
+.btn:hover{background:#fff;border-color:#fff}
+.btn.ghost{background:transparent;color:var(--acc)}
+.btn.ghost:hover{color:#0E0E0E;background:var(--acc)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(14,14,14,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.3em;font-size:15px;white-space:nowrap}
+nav{display:flex;gap:24px;font-size:15px;font-weight:600;color:var(--mute)}
+nav a{text-decoration:none}nav a:hover{color:var(--ink)}
+header .btn{min-height:42px;padding:0 18px;font-size:14px}
+@media(max-width:860px){nav{display:none}}
+
+/* hero */
+.hero{padding:56px 0 80px;border:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center}
+.pill{display:inline-block;border:2px solid var(--acc);color:var(--acc);padding:7px 16px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.08em}
+.hero h1{font-size:clamp(56px,10vw,132px);margin:22px 0 0;text-transform:uppercase}
+.hero h1 span{color:var(--acc);display:block}
+.hero p{font-size:clamp(18px,2.2vw,22px);font-weight:600;margin:20px 0 30px;max-width:30ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cats{margin-top:26px;color:var(--mute);font-weight:600;font-size:15px}
+.ticket{position:relative;background:var(--acc);color:#0E0E0E;border-radius:18px;padding:30px 30px 26px;transform:rotate(-3deg);box-shadow:0 30px 80px rgba(107,82,177,.35)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:118px;width:34px;height:34px;border-radius:50%;background:var(--bg)}
+.ticket::before{left:-17px}.ticket::after{right:-17px}
+.ticket .top{display:flex;justify-content:space-between;align-items:center;height:88px;border-bottom:3px dashed rgba(14,14,14,.35);margin-bottom:18px;padding-bottom:16px}
+.ticket .top b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;line-height:1;text-transform:uppercase}
+.ticket .top small{display:block;font-weight:700;font-size:13px;letter-spacing:.08em;margin-bottom:6px}
+.ticket ul{list-style:none;margin:0;padding:0}
+.ticket li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(14,14,14,.15);font-weight:700}
+.ticket li:last-child{border:0}
+.ticket li span:last-child{font-weight:600;font-size:14px;text-align:right;white-space:nowrap}
+.ticket .foot{margin-top:14px;font-size:13px;font-weight:700;letter-spacing:.06em;opacity:.75}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.ticket{transform:rotate(-2deg);margin:8px 6px 0}}
+
+/* dispos */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#0E0E0E;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card .face{background:var(--c);color:#0E0E0E;padding:18px 20px 20px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.card .st{align-self:flex-start;background:#0E0E0E;color:var(--c);font-size:12px;font-weight:800;letter-spacing:.08em;padding:6px 12px;border-radius:999px}
+.card h3{font-size:44px;text-transform:uppercase;overflow-wrap:break-word}
+.card .tour{font-size:13px;font-weight:700;letter-spacing:.08em;opacity:.7;margin-top:4px}
+.card .body{padding:16px 20px 20px;border-top:3px dashed var(--line);display:flex;flex-direction:column;gap:4px;flex:1}
+.card .venue{color:var(--c);font-size:12px;font-weight:800;letter-spacing:.1em}
+.card .dates{font-weight:700;font-size:18px;margin-bottom:16px}
+.card .btn{margin-top:auto;align-self:flex-start;min-height:44px;font-size:14px;background:transparent;color:var(--ink);border-color:var(--line)}
+.card .btn:hover{background:var(--c);border-color:var(--c);color:#0E0E0E}
+.card .body p{margin:0 0 14px}
+.ask{background:transparent;border:2px dashed var(--acc)}
+.ask .face{background:transparent;color:var(--ink)}
+.ask .st{background:var(--acc);color:#0E0E0E}
+.ask .btn{background:var(--acc);color:#0E0E0E;border-color:var(--acc)}
+.count{display:inline-grid;place-items:center;min-width:1.4em;height:1.4em;padding:0 .25em;border-radius:999px;background:var(--acc);color:#0E0E0E;font-size:.55em;vertical-align:middle}
+.ask .tour{color:var(--mute);opacity:1}
+.updated{color:var(--mute);font-size:14px;margin-top:18px}
+
+/* offers */
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+.offer{border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.offer:first-child{background:var(--acc);color:#0E0E0E}
+.offer:nth-child(2){background:var(--bg2);border:1px solid var(--line)}
+.offer h3{font-size:clamp(34px,4.5vw,52px);text-transform:uppercase}
+.offer .when{font-weight:800;font-size:13px;letter-spacing:.08em}
+.offer ul{margin:4px 0 0;padding-left:20px;font-weight:500}
+.offer li{margin:6px 0}
+@media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr)}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:36px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.step{padding:26px 24px;border-right:2px dashed var(--line)}
+.step:last-child{border:0}
+.step b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:56px;line-height:1;color:var(--acc)}
+.step h3{font-family:Inter,sans-serif;font-weight:800;font-size:19px;margin:14px 0 6px}
+.step p{margin:0;color:var(--mute)}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.step:nth-child(2){border-right:0}.step:nth-child(-n+2){border-bottom:2px dashed var(--line)}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}.step{border-right:0;border-bottom:2px dashed var(--line)}}
+
+/* b2b */
+.b2b{background:var(--vio);border:0}
+.b2b .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
+.b2b .lead{color:#ECE6F7}
+.b2b ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.b2b li{background:rgba(14,14,14,.25);border-radius:12px;padding:16px 18px;font-weight:700}
+.b2b .btn{margin-top:26px;background:#fff;border-color:#fff}
+@media(max-width:860px){.b2b .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* reviews */
+.reviews .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.tp{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:32px;text-align:center}
+.stars{display:flex;justify-content:center;gap:6px;margin-bottom:16px}
+.stars i{width:44px;height:44px;background:#00B67A;display:grid;place-items:center;border-radius:4px}
+.stars i.off{background:#3A3A3A}
+.stars svg{width:26px;height:26px;fill:#fff}
+.tp p{margin:0 0 20px;color:var(--mute)}
+.tp strong{display:block;font-size:22px;margin-bottom:8px;color:var(--ink)}
+@media(max-width:860px){.reviews .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.faq{max-width:820px;margin-top:30px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:700;font-size:18px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:28px;color:var(--acc);font-weight:500}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 20px;color:var(--mute);max-width:65ch}
+
+/* contact */
+.contact{background:var(--acc);color:#0E0E0E;border:0;text-align:center}
+.contact h2{font-size:clamp(44px,8vw,96px)}
+.contact p{font-size:19px;font-weight:600;margin:16px auto 30px;max-width:40ch}
+.contact .btn{background:#0E0E0E;color:var(--acc);border-color:#0E0E0E;min-height:56px;font-size:17px}
+.contact .handle{margin-top:16px;font-weight:700}
+/* mobile */
+.jump{display:none}
+.mbar{display:none}
+@media(max-width:860px){
+ .jump{display:flex;gap:8px;overflow-x:auto;padding:10px 20px;border-bottom:1px solid var(--line);scrollbar-width:none}
+ .jump a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+ header .btn{display:none}
+ section{padding:60px 0}
+ .hero{padding:32px 0 56px}
+ .offer{padding:24px}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:20;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+ .mbar .btn{width:100%;min-height:54px;font-size:16px}
+ footer{padding-bottom:96px!important}
+}
+footer{padding:34px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="The Circle, accueil">
+      <svg width="46" height="32" viewBox="0 0 64 44" aria-hidden="true"><g transform="rotate(-12 32 22)"><path d="M10 6 H54 A6 6 0 0 1 60 12 V17 A5 5 0 0 0 60 27 V32 A6 6 0 0 1 54 38 H10 A6 6 0 0 1 4 32 V27 A5 5 0 0 0 4 17 V12 A6 6 0 0 1 10 6 Z" fill="#ECE6F7" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="32" cy="22" r="8" fill="none" stroke="#6B52B1" stroke-width="4.5" stroke-dasharray="37 13.3" transform="rotate(47.5 32 22)"/></g></svg>
+      THE CIRCLE
+    </a>
+    <nav aria-label="Sections">
+      <a href="#dispos">Disponibilités</a>
+      <a href="#offres">Nos offres</a>
+      <a href="#entreprises">Entreprises</a>
+      <a href="#avis">Avis</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn dm" href="https://ig.me/m/thecircle.tickets" target="_blank" rel="noopener">Écrire en DM</a>
+  </div>
+  <div class="jump" aria-label="Aller à">
+    <a href="#dispos">Dispos</a><a href="#offres">Offres</a><a href="#comment">Comment ça marche</a><a href="#entreprises">Entreprises</a><a href="#avis">Avis</a><a href="#faq">FAQ</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="pill">CONCIERGERIE ÉVÉNEMENTIELLE</span>
+      <h1>Bienvenue dans <span>The Circle.</span></h1>
+      <p>Accédez aux concerts et évènements les plus demandés, partout en France.</p>
+      <div class="cta">
+        <a class="btn" href="#dispos">Voir les disponibilités</a>
+        <a class="btn ghost dm" href="https://ig.me/m/thecircle.tickets" target="_blank" rel="noopener">Faire une demande</a>
+      </div>
+      <div class="cats">Concerts · Sport · Évènements exclusifs</div>
+    </div>
+    <div class="ticket" aria-label="Aperçu des prochaines disponibilités">
+      <div class="top">
+        <div><small>EN CE MOMENT</small><b>Prochaines dispos</b></div>
+        <svg width="74" height="52" viewBox="0 0 64 44" aria-hidden="true"><g transform="rotate(-12 32 22)"><path d="M10 6 H54 A6 6 0 0 1 60 12 V17 A5 5 0 0 0 60 27 V32 A6 6 0 0 1 54 38 H10 A6 6 0 0 1 4 32 V27 A5 5 0 0 0 4 17 V12 A6 6 0 0 1 10 6 Z" fill="#0E0E0E"/><circle cx="32" cy="22" r="8" fill="none" stroke="#D2C7EE" stroke-width="4.5" stroke-dasharray="37 13.3" transform="rotate(47.5 32 22)"/></g></svg>
+      </div>
+      <ul id="peek"></ul>
+      <div class="foot">BILLETS VÉRIFIÉS · ACHAT 100 % SÉCURISÉ</div>
+    </div>
+  </div>
+</section>
+
+<section id="dispos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Nos disponibilités <span class="count" id="count"></span></h2>
+        <p class="lead">Les évènements sur lesquels on a des places ou une précommande ouverte. Un évènement ne figure pas ici ? Écrivez-nous, on part à sa recherche.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrer les évènements">
+        <button type="button" data-f="all" aria-pressed="true">Tout</button>
+        <button type="button" data-f="concert" aria-pressed="false">Concerts</button>
+        <button type="button" data-f="sport" aria-pressed="false">Sport</button>
+        <button type="button" data-f="festival" aria-pressed="false">Festivals</button>
+        <button type="button" data-f="pre" aria-pressed="false">Précommande</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="updated">Les disponibilités bougent vite : confirmez toujours en DM.</p>
+  </div>
+</section>
+
+<section id="offres">
+  <div class="wrap">
+    <h2>Deux façons d'avoir votre place</h2>
+    <p class="lead">Que la billetterie ne soit pas encore ouverte ou que tout soit déjà complet, on a une solution.</p>
+    <div class="offers">
+      <div class="offer">
+        <span class="when">AVANT LA MISE EN VENTE</span>
+        <h3>Précommande</h3>
+        <p>Vous réservez avant l'ouverture officielle, à un prix fixé à l'avance. Le jour J, c'est nous qui nous occupons de tout et nous assurons l'obtention de vos places.</p>
+        <ul><li>Prix connu dès la réservation</li><li>Plus de stress le jour de l'ouverture</li><li>Idéal pour les tournées qui partent en quelques minutes</li></ul>
+      </div>
+      <div class="offer">
+        <span class="when" style="color:var(--acc)">QUAND C'EST COMPLET</span>
+        <h3>Chasse de place</h3>
+        <p>L'évènement affiche complet ? On mobilise notre réseau de partenaires et de revendeurs vérifiés pour trouver vos places.</p>
+        <ul><li>Billets vérifiés, achat 100 % sécurisé</li><li>Concerts, matchs, festivals, soirées privées</li><li>Partout en France</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="comment">
+  <div class="wrap">
+    <h2>Comment ça marche</h2>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Écrivez-nous en DM</h3><p>Dites-nous l'évènement, la date et le nombre de places.</p></div>
+      <div class="step"><b>2</b><h3>On vous répond vite</h3><p>Disponibilité, catégorie et prix : tout est clair avant de valider.</p></div>
+      <div class="step"><b>3</b><h3>On sécurise vos places</h3><p>En précommande ou via notre réseau de revendeurs vérifiés.</p></div>
+      <div class="step"><b>4</b><h3>Vous profitez</h3><p>Vous recevez vos billets, il ne reste qu'à vivre l'évènement.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="b2b" id="entreprises">
+  <div class="wrap">
+    <div>
+      <h2>Entreprises &amp; CSE</h2>
+      <p class="lead">Offrez à vos équipes ou à vos clients les évènements dont tout le monde parle. On gère les places pour vos salariés, vos séminaires et vos invitations clients.</p>
+      <a class="btn dm" href="https://ig.me/m/thecircle.tickets" target="_blank" rel="noopener">Demander une offre groupe</a>
+    </div>
+    <ul>
+      <li>Roland-Garros, matchs du XV de France et des Bleus</li>
+      <li>Grands concerts en stade et en arena</li>
+      <li>Festivals et évènements exclusifs</li>
+      <li>Un seul interlocuteur, du devis aux billets</li>
+    </ul>
+  </div>
+</section>
+
+<section class="reviews" id="avis">
+  <div class="wrap">
+    <div>
+      <h2>Ils sont passés par The Circle</h2>
+      <p class="lead">Vous avez eu vos places avec nous ? Votre avis aide d'autres fans à nous faire confiance. Il ne prend qu'une minute.</p>
+    </div>
+    <div class="tp" id="tp"></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions fréquentes</h2>
+    <div class="faq">
+      <details><summary>C'est quoi, la précommande ?</summary><p>Vous réservez vos places avant l'ouverture officielle de la billetterie, à un prix fixé à l'avance. Le jour de la mise en vente, nous nous chargeons de l'achat et nous assurons l'obtention de vos places.</p></details>
+      <details><summary>L'évènement est complet, c'est encore possible ?</summary><p>Oui, c'est notre offre chasse de place. Nous passons par notre réseau de partenaires et de revendeurs vérifiés pour trouver des billets, même après le sold out.</p></details>
+      <details><summary>Les billets sont-ils fiables ?</summary><p>Nous travaillons uniquement avec des billets vérifiés, et l'achat est 100 % sécurisé.</p></details>
+      <details><summary>Vous couvrez quelles villes ?</summary><p>Toute la France, et certains évènements à l'étranger, comme Tomorrowland ou des concerts à Londres. Demandez-nous, on regarde.</p></details>
+      <details><summary>Comment vous contacter ?</summary><p>Uniquement par message privé sur Instagram, @thecircle.tickets. C'est là qu'on répond le plus vite.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Une place à trouver ?</h2>
+    <p>Dites-nous l'évènement, on s'occupe du reste. Infos &amp; demandes en DM.</p>
+    <a class="btn dm" href="https://ig.me/m/thecircle.tickets" target="_blank" rel="noopener">Écrire à @thecircle.tickets</a>
+    <div class="handle">instagram.com/thecircle.tickets</div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> The Circle · Conciergerie événementielle</span>
+    <a href="https://www.instagram.com/thecircle.tickets/" target="_blank" rel="noopener">Instagram @thecircle.tickets</a>
+  </div>
+</footer>
+<div class="mbar"><a class="btn" href="https://ig.me/m/thecircle.tickets" target="_blank" rel="noopener">Demander mes places en DM</a></div>
+
+<script>
+{
+/* ===== RÉGLAGES =====
+   Les évènements sont dans events.json, à côté de ce fichier : un objet par évènement
+   (evenement, sous_titre, categorie Concert/Sport/Festival, statut Précommande/Places dispo/Bientôt/Complet,
+   lieu, dates en texte, date_fin AAAA-MM-JJ, couleur de la DA).
+   Un évènement disparaît du site tout seul le lendemain de sa date_fin. */
+const TRUSTPILOT = ""; // lien de la page Trustpilot quand elle existe
+const NOTE = null;     // ex. 4.8 une fois qu'il y a de vrais avis
+const NB_AVIS = 0;
+const DA = ["#D2C7EE","#CBDDB8","#F4C7A7","#BCD6EC","#F0C3D1","#F1E1A6"];
+/* ===== fin des réglages ===== */
+
+const DM = "https://ig.me/m/thecircle.tickets";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const d = new Date(), today = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const norm = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+
+const toEvent = o => {
+  const st = norm(o.statut), c = String(o.couleur || "").trim().toUpperCase();
+  return {
+    afficher: norm(o.afficher) !== "non", nom: String(o.evenement || "").trim(), tour: o.sous_titre || "", cat: norm(o.categorie),
+    statut: st.startsWith("pre") ? "pre" : st.startsWith("bient") ? "soon" : st.startsWith("compl") ? "full" : "dispo",
+    lieu: o.lieu || "", dates: o.dates || "", fin: String(o.date_fin || "").trim(),
+    couleur: DA.includes(c) ? c : DA[0]
+  };
+};
+const keep = list => list.filter(e => e.nom && e.afficher && e.statut !== "full" && (!/^\d{4}-\d{2}-\d{2}$/.test(e.fin) || e.fin >= today))
+  .sort((a, b) => (a.fin || "9999").localeCompare(b.fin || "9999"));
+
+const fit = n => { const w = Math.max(...n.split(/\s+/).map(x => x.length)); return w > 11 ? 30 : w > 9 ? 34 : w > 7 ? 40 : 44; };
+const label = s => ({pre:"PRÉCOMMANDE DISPONIBLE", soon:"BIENTÔT", dispo:"PLACES DISPONIBLES"})[s];
+const short = s => ({pre:"Précommande", soon:"Bientôt", dispo:"Places dispo"})[s];
+const card = e => `<article class="card" style="--c:${e.couleur}">
+  <div class="face"><span class="st">${label(e.statut)}</span><div><h3 style="font-size:${fit(e.nom)}px">${esc(e.nom)}</h3><div class="tour">${esc(e.tour)}</div></div></div>
+  <div class="body"><span class="venue">${esc(e.lieu)}</span><span class="dates">${esc(e.dates)}</span>
+  <a class="btn" href="${DM}" target="_blank" rel="noopener">${e.statut === "soon" ? "Être prévenu en DM" : "Billets en DM"}</a></div></article>`;
+const ask = `<article class="card ask"><div class="face"><span class="st">CHASSE DE PLACE</span><div><h3>Votre évènement ?</h3><div class="tour">IL N'EST PAS DANS LA LISTE</div></div></div>
+  <div class="body"><span class="dates">On le cherche pour vous, même s'il est complet.</span><a class="btn" href="${DM}" target="_blank" rel="noopener">Faire une demande</a></div></article>`;
+
+let live = [], filter = "all";
+const draw = () => {
+  const list = live.filter(e => filter === "all" || (filter === "pre" ? e.statut === "pre" : e.cat === filter));
+  $("grid").innerHTML = list.map(card).join("") + ask;
+  $("peek").innerHTML = live.slice(0, 4).map(e => `<li><span>${esc(e.nom)}</span><span>${short(e.statut)}</span></li>`).join("");
+  $("count").textContent = live.length;
+};
+document.querySelectorAll(".filters button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".filters button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  filter = b.dataset.f; draw();
+}));
+
+draw();
+fetch("events.json", {cache: "no-cache"})
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(list => { live = keep(list.map(toEvent)); draw(); })
+  .catch(() => { $("grid").innerHTML = ask; });
+
+$("yr").textContent = d.getFullYear();
+const star = '<svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg>';
+const full = NOTE ? Math.round(NOTE) : 0;
+$("tp").innerHTML = `<div class="stars">${[1,2,3,4,5].map(i => `<i class="${i <= full ? "" : "off"}">${star}</i>`).join("")}</div>` +
+  (NOTE ? `<strong>${esc(NOTE)} / 5 sur Trustpilot</strong><p>${esc(NB_AVIS)} avis vérifiés</p>`
+        : `<strong>Nos avis arrivent sur Trustpilot</strong><p>Soyez parmi les premiers à raconter votre expérience.</p>`) +
+  (TRUSTPILOT ? `<a class="btn" href="${esc(TRUSTPILOT)}" target="_blank" rel="noopener">Laisser un avis</a>`
+              : `<a class="btn" href="${DM}" target="_blank" rel="noopener">Nous écrire en DM</a>`);
+
+addEventListener("claude:export", ev => ev.detail.setRows("#grid", live.map(e => ({"Évènement": e.nom, "Statut": label(e.statut), "Lieu": e.lieu, "Dates": e.dates}))));
+}
+</script>
+</body>
+</html>

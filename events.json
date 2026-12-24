@@ -1,0 +1,102 @@
+[
+  {
+    "evenement": "Charli XCX",
+    "sous_titre": "FILM TOUR",
+    "categorie": "Concert",
+    "statut": "Places dispo",
+    "lieu": "PARIS — ACCOR ARENA",
+    "dates": "Mercredi 24 février 2027",
+    "date_fin": "2027-02-24",
+    "couleur": "#F0C3D1"
+  },
+  {
+    "evenement": "Angèle",
+    "sous_titre": "INSTINCT TOUR",
+    "categorie": "Concert",
+    "statut": "Places dispo",
+    "lieu": "PARIS — ACCOR ARENA",
+    "dates": "8, 9, 10, 12 & 13 mars 2027",
+    "date_fin": "2027-03-13",
+    "couleur": "#D2C7EE"
+  },
+  {
+    "evenement": "France – Espagne",
+    "sous_titre": "MATCH",
+    "categorie": "Sport",
+    "statut": "Précommande",
+    "lieu": "SAINT-DENIS — STADE DE FRANCE · 20H45",
+    "dates": "Dimanche 28 mars 2027",
+    "date_fin": "2027-03-28",
+    "couleur": "#BCD6EC"
+  },
+  {
+    "evenement": "U2",
+    "sous_titre": "ON EARTH TOUR",
+    "categorie": "Concert",
+    "statut": "Places dispo",
+    "lieu": "PARIS — STADE DE FRANCE",
+    "dates": "5, 8 & 9 mai 2027 · Londres en juin",
+    "date_fin": "2027-06-25",
+    "couleur": "#F4C7A7"
+  },
+  {
+    "evenement": "Roland-Garros",
+    "sous_titre": "2027",
+    "categorie": "Sport",
+    "statut": "Précommande",
+    "lieu": "PARIS — STADE ROLAND-GARROS",
+    "dates": "17 mai – 6 juin 2027",
+    "date_fin": "2027-06-06",
+    "couleur": "#F4C7A7"
+  },
+  {
+    "evenement": "Tomorrowland",
+    "sous_titre": "2027",
+    "categorie": "Festival",
+    "statut": "Précommande",
+    "lieu": "BOOM, BELGIQUE — DE SCHORRE",
+    "dates": "16–18 & 23–25 juillet 2027",
+    "date_fin": "2027-07-25",
+    "couleur": "#CBDDB8"
+  },
+  {
+    "evenement": "Oasis",
+    "sous_titre": "STADE DE FRANCE",
+    "categorie": "Concert",
+    "statut": "Places dispo",
+    "lieu": "PARIS — STADE DE FRANCE",
+    "dates": "20 & 23 juillet 2027",
+    "date_fin": "2027-07-23",
+    "couleur": "#CBDDB8"
+  },
+  {
+    "evenement": "Theodora",
+    "sous_titre": "SEXY TOUR",
+    "categorie": "Concert",
+    "statut": "Précommande",
+    "lieu": "PARIS — ACCOR ARENA",
+    "dates": "13 & 14 décembre 2027",
+    "date_fin": "2027-12-14",
+    "couleur": "#F0C3D1"
+  },
+  {
+    "evenement": "Ninho",
+    "sous_titre": "QUATTRO TOUR",
+    "categorie": "Concert",
+    "statut": "Précommande",
+    "lieu": "PARIS — STADE DE FRANCE",
+    "dates": "20, 21, 22 & 23 avril 2028",
+    "date_fin": "2028-04-23",
+    "couleur": "#F1E1A6"
+  },
+  {
+    "evenement": "Triangle des Bermudes",
+    "sous_titre": "1ER STADE",
+    "categorie": "Concert",
+    "statut": "Places dispo",
+    "lieu": "PARIS — STADE DE FRANCE",
+    "dates": "Samedi 26 août 2028",
+    "date_fin": "2028-08-26",
+    "couleur": "#BCD6EC"
+  }
+]
